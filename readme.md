@@ -1,8 +1,6 @@
 # DaVinci Resolve OpenCaptions
 
-| NOTE: Starting with DaVinci Resolve 21, the PAID STUDIO version is required to run scripts. This is a change to DaVinci Resolve that we have no control over. (OpenCaption continue to work on the free version of DaVinci Resolve 19 and 20.)
-
-
+> NOTE: Starting with DaVinci Resolve 21, the PAID STUDIO version is required to run scripts. This is a change to DaVinci Resolve that we have no control over. (OpenCaption continue to work on the free version of DaVinci Resolve 19 and 20.)
 
 Free & Open-Source subtitle to Text+ tool for DaVinci Resolve. No subscriptions. No paywalls. Just captions that work.
 
